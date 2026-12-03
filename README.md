@@ -57,7 +57,7 @@ COPSPEECH_SP_prueba.IDX
 > ⚠️ **Puede haber conflictos con los audios de policía que hablan por megáfono provocando que el juego se congele, en el emulador Dolphin se puede omitir el error pero en hardware real no**
 
 Para solucionarlo, haz esto:
-(Debido a que esos audios varían entre idiomas el proceso toca hacerlo manual.)
+(Debido a que esos audios varían entre idiomas el proceso toca hacerlo manual, todos estos scripts los encuentra en la carpeta Complementos)
 
 ### 1.
 Extrae el `.BIG` nuevo, **el que tiene el nombre de `_prueba`, no el original**, con el script `Extraer_big.py` (para usarlo debe editar las variables de las rutas).
