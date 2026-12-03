@@ -22,54 +22,54 @@ Básicamente, esto te permite **portear los audios de PS2 a GC**.
 
 ## 🚀 Cómo usarlo
 
-1. Mete en la carpeta **`entrada`** los archivos originales `.BIG` y `.IDX` del idioma que quieras de la versión de PS2.
+**1.** Mete en la carpeta **`entrada`** los archivos originales `.BIG` y `.IDX` del idioma que quieras de la versión de PS2.
 
 Ejemplo:
+```
 COPSPEECH_SP.BIG
 COPSPEECH_SP.IDX
+```
 
-
-2. Ejecuta el script **`iniciar.py`**
+**2.** Ejecuta el script **`iniciar.py`**
 
 Espera unos minutos a que se complete el proceso automáticamente.
 
 
-3. Una vez termine, los archivos nuevos quedarán guardados en la carpeta **`salida`** con el nombre de **`_prueba`** al final.
+**3.** Una vez termine, los archivos nuevos quedarán guardados en la carpeta **`salida`** con el nombre de **`_prueba`** al final y listos para ser reemplazados en el juego de la versión de GameCube.
 
 Ejemplo:
+```
 COPSPEECH_SP_prueba.BIG
 COPSPEECH_SP_prueba.IDX
-
-
-¡Y listo! 🎉 Esos archivos ya quedan listos para ser reemplazados en el juego de la versión de GameCube.
+```
 
 ---
 
 > ⚠️ **Nota importante:**
 > Para reemplazar los archivos en la versión de GameCube es necesario extraer el contenido de una **ISO original de GameCube** con herramientas de terceros como **GameCube ISO Tool**.
 >
-> Y a su vez es necesario extraer los `.bin` del juego con herramientas como **NFS.BIN.TOOL de Ekey**.
+> Y a su vez es necesario extraer y empaquetar los `.bin` del juego con herramientas como **NFS.BIN.TOOL de Ekey**.
 
 ---
 
 ## 📢 Nota sobre los audios de policía con megáfono
 
-> ⚠️ **Puede haber conflictos con los audios de policía que hablan por megáfono provocando que el juego se congele.**
+> ⚠️ **Puede haber conflictos con los audios de policía que hablan por megáfono provocando que el juego se congele, en el emulador Dolphin se puede omitir el error pero en hardware real no**
 
-Debido a que esos audios varían entre idiomas el proceso toca hacerlo manual.
 Para solucionarlo, haz esto:
+(Debido a que esos audios varían entre idiomas el proceso toca hacerlo manual.)
 
 ### 1.
-Extrae el `.BIG` nuevo "_prueba" y el .Big original, con el script `extraer_big.py` que está en la carpeta **`complementos`** (para usarlo debe editar las variables de las rutas).
+Extrae el `.BIG` nuevo, **el que tiene el nombre de `_prueba`, no el original**, con el script `Extraer_big.py` (para usarlo debe editar las variables de las rutas).
 
 ### 2.
-Busca entre los archivos del .Big original los que contengan los audios de megáfono. Para ello puedes usar herramientas como **foobar con vgmstream** para escuchar los audios y ubicarlos.
+Busca entre los archivos `.str` los que contengan los audios de megáfono. Para ello puedes usar herramientas como **foobar con vgmstream** para escuchar los audios y ubicarlos.
 
 ### 3.
-Una vez ubicados, sepáralos en otra carpeta y ejecuta el script `invertir_endianes_megafono.py` (para usarlo debe editar las variables de las rutas)..
+Una vez ubicados, sepáralos en otra carpeta y ejecuta el script `Fix_endianes_megafono.py` (para usarlo debe editar las variables de las rutas).
 
 ### 4.
-Luego reemplaza los archivos en el contenido extraido del .BIG _prueba con las ya convertidas y empaqueta un nuevo `.BIG` con el script `crear_big.py`.
+Luego reemplaza los archivos originales con las ya convertidos y empaqueta un nuevo `.BIG` con el script `Empaquetar_big.py` (para usarlo debe editar las variables de las rutas).
 
 ¡Y listo! 🔊
 
@@ -78,6 +78,7 @@ Luego reemplaza los archivos en el contenido extraido del .BIG _prueba con las y
 ## 🙏 Créditos y agradecimientos
 
 * **ZARF** - Por la investigación y desarrollo para crear la lógica de los scripts.
+* **Trincho** - Por testeos de los archivos en Emulación y Hardware real.
 * **Meta AI** - Por la programación de los scripts.
 
 ---
