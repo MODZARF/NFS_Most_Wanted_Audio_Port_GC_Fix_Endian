@@ -11,7 +11,7 @@ Básicamente, esto te permite **portear los audios de PS2 a GC**.
 
 ## 📋 Requisitos
 
-* Tener una copia **original** del juego de PS2
+* Tener una copia **original** del juego de PS2 región PAL
 * Tener una copia **original** del juego de GameCube
 * Tener extraídos de la ISO de PS2 los archivos:
     * `.BIG`
@@ -22,7 +22,7 @@ Básicamente, esto te permite **portear los audios de PS2 a GC**.
 
 ## 🚀 Cómo usarlo
 
-**1.** Mete en la carpeta **`entrada`** los archivos originales `.BIG` y `.IDX` del idioma que quieras de la versión de PS2.
+**1.** Mete en la carpeta **`entrada`** los archivos originales `.BIG` y `.IDX` del idioma que quieras de la versión de PS2 región PAL.
 
 Ejemplo:
 ```
